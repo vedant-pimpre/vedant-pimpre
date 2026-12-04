@@ -9,6 +9,7 @@ Welcome to my GitHub profile! I am a passionate developer currently exploring th
 - 🌱 I’m currently learning **Python, HTML, CSS, JavaScript, C, and C++**.
 - 💡 Interested in problem-solving, web development, and understanding how software works under the hood.
 - ⚡ Fun fact: From high-level scripting in Python to low-level memory management in C, I enjoy learning across the entire stack!
+- ⚽ Outside of coding, I'm a huge fan of **football**!
 
 ---
 
