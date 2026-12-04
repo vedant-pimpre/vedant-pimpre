@@ -27,13 +27,12 @@ Welcome to my GitHub profile! I am a passionate developer currently exploring th
 ---
 
 ### 📊 GitHub Stats
-*(Replace `YOUR_GITHUB_USERNAME` below with your actual GitHub username)*
 
 ![Vedant's GitHub Stats](https://github-readme-stats.vercel.app/api?username=vedant-pimpre&show_icons=true&theme=tokyonight)
 
 ---
 
 ### 📫 Connect with Me
-- **GitHub:** [@YOUR_GITHUB_USERNAME](https://github.com/vedant-pimpre)
+- **GitHub:** [Vedant Pimpre](https://github.com/vedant-pimpre)
 - **LinkedIn:** [Vedant Pimpre](https://linkedin.com/in/vedant-pimpre-)
 - **Email:** vedantpimpre28@gmail.com
